@@ -2,7 +2,7 @@
   "devDependencies": {
     "daisyui": "^5.5.19",
     "prettier": "3.0.3",
-    "tailwindcss": "^4.2.2"
+    "tailwindcss": "^4.3.5"
   },
   "scripts": {
     "build:css": "tailwindcss -i src/input.css -o static/output.css"

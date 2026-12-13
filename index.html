@@ -29,11 +29,6 @@
 
 <body class="pb-24 bg-gray-100 md:pb-0">
   <header class="fixed inset-x-0 top-0 z-50 border-b border-white/20 bg-black/60 backdrop-blur-md">
-    <div class="px-4 py-2 font-sans text-center text-white sm:px-6 lg:px-8" style="background-image: linear-gradient(to right, var(--color-primary), var(--color-primary-light));">
-      <span class="text-sm font-semibold sm:text-base">
-        🔥 AKCE: 6 měsíců za 999 Kč/měs. + Vstupní trénink ZDARMA! <a href="#discount" class="underline underline-offset-2 hover:opacity-90">[Chci využít →]</a>
-      </span>
-    </div>
     <nav class="px-4 mx-auto navbar max-w-7xl sm:px-6 lg:px-8" aria-label="Global">
       <div class="navbar-start">
         <a href="/" class="gap-2 px-2 text-white normal-case btn btn-ghost">
@@ -44,7 +39,6 @@
 
       <div class="hidden navbar-center md:flex">
         <ul class="gap-1 px-1 text-white menu menu-horizontal">
-          <li><a href="index.html#clenstvi">Členství</a></li>
           <li><a href="index.html#faq">FAQ</a></li>
           <li><a href="gallery.html">Galerie</a></li>
           <li><a href="rules.html">Provozní řád</a></li>
@@ -73,7 +67,6 @@
             </svg>
           </label>
           <ul tabindex="0" class="p-2 mt-3 shadow menu menu-sm dropdown-content z-60 w-60 rounded-box bg-base-100 mobile-menu-panel">
-            <li><a href="index.html#clenstvi">Členství</a></li>
             <li><a href="index.html#faq">FAQ</a></li>
             <li><a href="gallery.html">Galerie</a></li>
             <li><a href="rules.html">Provozní řád</a></li>
@@ -93,12 +86,9 @@
         <h1 class="text-4xl font-bold leading-tight sm:text-6xl lg:whitespace-nowrap">
           Privátní Fitness 24/7 v Ostravě
         </h1>
-        <p class="mt-6 text-lg leading-8 text-gray-100 sm:text-xl">
-          Absolutní soukromí a svoboda. Cvičte kdykoliv, bez front.
+        <p class="inline-block max-w-2xl px-6 py-4 mt-10 text-lg font-bold leading-7 text-white bg-primary rounded-box shadow-xl ring-2 ring-white/80 sm:text-xl">
+          Provozovna je v současné době uzavřena a členství nelze zakoupit.
         </p>
-        <div class="mt-10">
-          <a href="#clenstvi" class="btn btn-primary btn-lg">Zobrazit ceník</a>
-        </div>
       </div>
     </div>
   </section>
@@ -183,227 +173,6 @@
     </div>
   </section>
 
-  <!-- Modal: Student Discount -->
-  <dialog id="modal_student" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">🎓 Ověření studentské slevy</h3>
-      <p class="py-2 text-sm text-gray-600">Vyplňte níže, přidejte foto studentského průkazu a my vám pošleme promo kód na slevu 10%.</p>
-      <form method="dialog" id="student_form">
-        <div class="mt-2 form-control">
-          <label class="label"><span class="label-text">Jméno</span></label>
-          <input type="text" name="name" required placeholder="Vaše jméno" class="w-full input input-bordered" />
-        </div>
-        <div class="mt-2 form-control">
-          <label class="label"><span class="label-text">Email</span></label>
-          <input type="email" name="email" required placeholder="vas@email.cz" class="w-full input input-bordered" />
-        </div>
-        <div class="modal-action">
-          <button type="button" onclick="document.getElementById('modal_student').close()" class="btn btn-ghost">Zavřít</button>
-          <a href="mailto:olympiagymcz@gmail.com?subject=Studentská%20sleva%20-%20ověření" class="btn btn-info">Odeslat</a>
-        </div>
-      </form>
-    </div>
-    <form method="dialog" class="modal-backdrop"><button>close</button></form>
-  </dialog>
-
-  <!-- Modal: Referral -->
-  <dialog id="modal_referral" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">Odměna za doporučení</h3>
-      <p class="py-2 text-sm text-gray-600">Přiveďte kamaráda a získejte 10% slevu na každý měsíc, kdy je váš kamarád aktivním členem. Slevy se sčítají!</p>
-      <div class="mt-2 form-control">
-        <label class="label"><span class="label-text">Váš email (stávající člen)</span></label>
-        <input type="email" placeholder="vas@email.cz" class="w-full input input-bordered" />
-      </div>
-      <div class="mt-2 form-control">
-        <label class="label"><span class="label-text">Email nového člena</span></label>
-        <input type="email" placeholder="kamarad@email.cz" class="w-full input input-bordered" />
-      </div>
-      <div class="modal-action">
-        <form method="dialog">
-          <button class="btn btn-ghost">Zavřít</button>
-        </form>
-        <a href="mailto:olympiagymcz@gmail.com?subject=Referral%20program" class="btn btn-accent">Odeslat</a>
-      </div>
-    </div>
-    <form method="dialog" class="modal-backdrop"><button>close</button></form>
-  </dialog>
-
-  <section class="w-full py-10 sm:py-8" id="clenstvi">
-    <div class="px-6 mx-auto max-w-7xl lg:px-8">
-      <div class="max-w-4xl mx-auto text-center">
-        <h2 class="text-base font-semibold leading-7 text-accent">
-          Možnosti členství
-        </h2>
-        <p class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-          Vstupné pro každého
-        </p>
-      </div>
-      <p class="max-w-2xl mx-auto mt-4 text-base leading-7 text-center text-gray-600 sm:mt-6 sm:text-lg sm:leading-8">
-        Jsme privátní fitness centrum otevřené 24/7. Pro maximální pohodlí a bezpečí je vstup možný jen po registraci,
-        zaplacení členství a vstupní prohlídce, díky čemuž centrum není přeplněné a má dost prostoru pro všechny.
-      </p>
-
-      <div class="mt-6 sm:mt-8" id="discount">
-        <div class="flex flex-col gap-3 sm:flex-row sm:items-stretch sm:gap-6">
-
-          <!-- Student Discount Alert -->
-          <div role="alert" class="flex items-center flex-1 gap-3 px-4 py-2.5 text-gray-900 bg-white border border-gray-200 shadow-sm rounded-2xl min-h-20 sm:gap-4 sm:px-6 sm:py-3 sm:min-h-24">
-            <div class="p-0 stat">
-              <div class="text-xs text-gray-500 stat-title">🎓 Studentská sleva</div>
-              <div class="text-xl stat-value text-accent sm:text-2xl">10%</div>
-              <div class="text-gray-500 stat-desc">Po ověření průkazu</div>
-            </div>
-            <button onclick="document.getElementById('modal_student').showModal()" class="ml-auto btn btn-sm btn-outline btn-accent">Ověřit</button>
-          </div>
-
-          <!-- Referral Stat -->
-          <div class="flex items-center flex-1 gap-3 px-4 py-2.5 bg-white border border-gray-200 shadow-sm rounded-2xl min-h-20 sm:gap-4 sm:px-6 sm:py-3 sm:min-h-24">
-            <div class="p-0 stat">
-              <div class="text-xs text-gray-500 stat-title">Odměna za doporučení</div>
-              <div class="text-xl stat-value text-accent sm:text-2xl">10%</div>
-              <div class="text-gray-500 stat-desc">Cvičte klidně zdarma</div>
-            </div>
-            <button onclick="document.getElementById('modal_referral').showModal()" class="ml-auto btn btn-sm btn-outline btn-accent">Zjistit více</button>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="mt-8 space-y-4 sm:mt-10 sm:space-y-6" id="pricing">
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
-          <div class="order-2 bg-white shadow-xl card ring-1 ring-gray-200 md:order-1">
-            <div class="h-full p-5 text-gray-900 card-body sm:p-6 md:min-h-108">
-              <div class="md:min-h-28">
-                <h3 id="tier-weekly" class="text-xl font-semibold leading-tight text-gray-900">Týdenní členství</h3>
-                <p class="mt-2 text-sm text-gray-600">Bez dlouhodobého závazku.</p>
-              </div>
-              <p class="mt-3 text-4xl font-bold text-gray-900 sm:text-5xl">333 Kč</p>
-              <p class="-mt-2 text-sm font-medium text-gray-500">/týden</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>Samoobslužný vstup</li>
-                <li>Žádné závazky</li>
-                <li>24/7 přístup</li>
-              </ul>
-              <div class="mt-4 card-actions">
-                <a href="https://buy.stripe.com/bJe3cu4cJcfv8Qj3Gu43S06" data-payment-confirm="true" class="w-full bg-white btn btn-ghost border-primary text-primary hover:bg-white/90 hover:border-(--color-primary-light)">Vybrat týdenní</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="order-1 bg-white shadow-xl card md:order-2 md:shadow-2xl md:-translate-y-2" style="border: 2px solid var(--color-primary); box-shadow: 0 0 20px rgba(123, 66, 246, 0.3);" id="promo">
-            <div class="h-full p-5 text-gray-900 card-body sm:p-6 md:min-h-[29.7rem]">
-              <div class="md:min-h-28">
-                <span class="inline-flex px-3 py-1 text-xs font-semibold tracking-wide text-yellow-900 uppercase bg-yellow-300 rounded-md">NEJVÝHODNĚJŠÍ</span>
-                <h3 id="tier-six-month" class="mt-3 text-xl font-semibold text-gray-900">Speciální balíček 6 měsíců</h3>
-                <p class="mt-2 text-sm text-gray-600">Nejvýhodnější členství s bonusem navíc.</p>
-              </div>
-              <p class="mt-3 text-4xl font-bold text-gray-900 sm:text-5xl">999 Kč</p>
-              <p class="-mt-2 text-sm font-medium text-gray-500">/měsíc na 6 měsíců</p>
-              <p class="mt-1 text-xs text-gray-500">Ušetříte 1 800 Kč oproti měsíčnímu členství</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>ZDARMA: Vstupní trénink (1 000 Kč)</li>
-                <li>Samoobslužný vstup</li>
-                <li>24/7 přístup</li>
-              </ul>
-              <div class="mt-4 card-actions">
-                <a href="https://buy.stripe.com/bJeaEWeRna7nfeHdh443S07" data-payment-confirm="true" class="w-full text-white border-0 btn bg-primary hover:bg-(--color-primary-light)">Chci 6měsíční akci</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="order-3 bg-white shadow-xl card ring-1 ring-gray-200 md:order-3">
-            <div class="h-full p-5 text-gray-900 card-body sm:p-6 md:min-h-108">
-              <div class="md:min-h-28">
-                <h3 id="tier-monthly" class="text-xl font-semibold text-gray-900">Měsíční členství</h3>
-                <p class="mt-2 text-sm text-gray-600">Nejlepší pro pravidelné cvičení.</p>
-              </div>
-              <p class="mt-3 text-4xl font-bold text-gray-900 sm:text-5xl">1299 Kč</p>
-              <p class="-mt-2 text-sm font-medium text-gray-500">/měsíc</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>Samoobslužný vstup</li>
-                <li>Žádné závazky</li>
-                <li>24/7 přístup</li>
-              </ul>
-              <div class="mt-4 card-actions">
-                <a href="https://buy.stripe.com/eVa28N1Eadv31qwbII" data-payment-confirm="true" class="w-full bg-white btn btn-ghost border-primary text-primary hover:bg-white/90 hover:border-(--color-primary-light)">Vybrat měsíční</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 md:max-w-5xl md:mx-auto">
-          <div class="w-full shadow-lg bg-white/95 card ring-1 ring-gray-200 md:max-w-md md:justify-self-center">
-            <div class="p-4 text-gray-900 card-body sm:p-5">
-              <div class="md:min-h-20">
-                <h3 id="tier-trial" class="text-lg font-semibold text-gray-900">Zkušební vstup</h3>
-                <p class="mt-2 text-sm text-gray-600">Jednorázová návštěva.</p>
-              </div>
-              <p class="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">200 Kč</p>
-              <p class="-mt-1 text-sm font-medium text-gray-500">/vstup</p>
-              <ul class="mt-2 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>Na domluvený čas</li>
-                <li>Osobní seznámení</li>
-                <li>Bez závazku</li>
-              </ul>
-              <div class="mt-3 card-actions">
-                <a href="https://buy.stripe.com/3csdRvfv02QpfhmdQS" data-payment-confirm="true" class="w-full btn btn-outline border-primary text-primary hover:border-(--color-primary-light) hover:bg-(--color-primary-light) hover:text-white">Koupit vstup</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="w-full shadow-lg bg-white/95 card ring-1 ring-gray-200 md:max-w-md md:justify-self-center">
-            <div class="p-4 text-gray-900 card-body sm:p-5">
-              <div class="md:min-h-20">
-                <h3 id="tier-personal-training" class="text-lg font-semibold text-gray-900">Vstup a osobní trénink</h3>
-                <p class="mt-2 text-sm text-gray-600">60 min s trenérem + vstup</p>
-              </div>
-              <p class="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">1000 Kč</p>
-              <p class="-mt-1 text-sm font-medium text-gray-500">/trénink</p>
-              <ul class="mt-2 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>Trenér se ozve a domluví termín</li>
-                <li>Přineste čistou obuv a ručník</li>
-              </ul>
-              <div class="mt-3 card-actions">
-                <a href="https://buy.stripe.com/aEU7t71Ea9eNd9e6os" data-payment-confirm="true" class="w-full btn btn-outline border-primary text-primary hover:border-(--color-primary-light) hover:bg-(--color-primary-light) hover:text-white">Koupit trénink</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="w-full py-16 sm:py-8" id="additional-services">
-    <div class="px-6 mx-auto max-w-7xl lg:px-8">
-      <div class="max-w-4xl mx-auto text-center">
-        <h2 class="text-base font-semibold leading-7 text-accent">Dodatečné služby</h2>
-        <p class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">Skříňky na vaše osobní věci</p>
-      </div>
-
-      <div class="max-w-3xl mx-auto mt-12">
-        <div class="bg-white shadow-xl card ring-1 ring-gray-200">
-          <div class="p-5 text-gray-900 card-body sm:p-6">
-            <h3 class="text-xl font-semibold text-gray-900">Osobní skříňka</h3>
-            <p class="mt-2 text-sm text-gray-600">Nechcete s sebou nosit věci pokaždé, když jdete cvičit? Pronajměte si osobní skříňku a nechte si své vybavení bezpečně uložené v našem fitness centru.</p>
-            <p class="mt-3 text-4xl font-bold text-gray-900 sm:text-5xl">200 Kč</p>
-            <p class="-mt-2 text-sm font-medium text-gray-500">/měsíc</p>
-            <ul class="mt-3 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-              <li>Bezpečné uložení cvičebního oblečení, ručníků a dalšího vybavení</li>
-              <li>Skříňky jsou pod dohledem kamery</li>
-              <li>Omezený počet skříněk — rezervujte si svoji co nejdříve</li>
-            </ul>
-            <div class="mt-4 card-actions">
-              <a href="https://buy.stripe.com/8x27sKgZv4N35E77WK43S05" data-locker-confirm="true"
-                class="w-full btn btn-outline border-primary text-primary hover:border-(--color-primary-light) hover:bg-(--color-primary-light) hover:text-white">Pronajmout skříňku</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-
-    </div>
-  </section>
 
   <section id="faq">
     <div class="px-6 py-16 mx-auto max-w-7xl sm:py-24 lg:px-8">
@@ -469,18 +238,6 @@
         <div class="bg-white border border-gray-200 collapse collapse-plus">
           <input type="radio" name="faq-accordion-cs" />
           <div class="text-base font-semibold text-gray-900 collapse-title">
-            Mohu si pronajmout skříňku?
-          </div>
-          <div class="text-gray-600 collapse-content">
-            <p>
-              Ano! Uzamykatelná skříňka stojí 200 Kč měsíčně. <a href="https://buy.stripe.com/8x27sKgZv4N35E77WK43S05" data-locker-confirm="true" class="font-semibold text-accent hover:text-accent-600">Pronajměte si skříňku zde</a>.
-            </p>
-          </div>
-        </div>
-
-        <div class="bg-white border border-gray-200 collapse collapse-plus">
-          <input type="radio" name="faq-accordion-cs" />
-          <div class="text-base font-semibold text-gray-900 collapse-title">
             Jak zruším členství?
           </div>
           <div class="text-gray-600 collapse-content">
@@ -526,43 +283,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      function getQueryParam(param) {
-        const queryString = window.location.search.substring(1);
-        const params = queryString.split('&');
-        for (var i = 0; i < params.length; i++) {
-          var pair = params[i].split('=');
-          if (pair[0] === param) {
-            return decodeURIComponent(pair[1]);
-          }
-        }
-        return null;
-      }
-
-      var clid = getQueryParam('clid');
-
-      if (clid) {
-        var membershipButtons = [
-          { selector: 'a[aria-describedby="tier-freelancer"]', conversionId: 'single_day_entry' },
-          { selector: 'a[aria-describedby="tier-single-entry-trainer"]', conversionId: 'trainer_session' },
-          { selector: 'a[aria-describedby="tier-enterprise"]', conversionId: 'monthly_membership' },
-          { selector: 'a[aria-describedby="tier-weekly"]', conversionId: 'weekly_membership' },
-        ];
-
-        membershipButtons.forEach(function (item) {
-          var btn = document.querySelector(item.selector);
-          if (btn) {
-            btn.addEventListener('click', function () {
-              var conversionURL = 'https://go.olympiagym.cz/.shortio/conversion?c=' + item.conversionId + '&clid=' + clid;
-              navigator.sendBeacon(conversionURL);
-            });
-          }
-        });
-      }
-    })();
-  </script>
-
   <div class="sticky bottom-0 z-50 border-t dock border-black/10 bg-base-100/95 backdrop-blur md:hidden">
     <a href="/" aria-label="Domů" class="font-semibold text-accent-600 contrast-125 saturate-150">
       <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -570,153 +290,8 @@
       </svg>
       <span class="dock-label">Domů</span>
     </a>
-    <a href="#clenstvi" aria-label="Ceník">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M6 4h12a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm2 7h8m-8 4h5" />
-      </svg>
-      <span class="dock-label">Ceník</span>
-    </a>
-    <a href="https://buy.stripe.com/bJe3cu4cJcfv8Qj3Gu43S06" data-weekly-membership-modal="true" aria-label="Členství 333">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
-      </svg>
-      <span class="dock-label">Členství 333</span>
-    </a>
   </div>
-  <dialog id="locker-confirm-modal-cs" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">Pronájem skříňky</h3>
-      <p class="py-4">.Skvělá volba! Přesměrujeme vás na zabezpečenou platbu Stripe.
-        Po zaplacení se Vám ozveme a domluvíme která skříňka bude vaše.
-      </p>
-      <div class="modal-action">
-        <form method="dialog">
-          <button class="btn btn-ghost">Zavřít</button>
-        </form>
-        <a id="locker-continue-cs" href="#" class="btn btn-primary">Pokračovat k platbě</a>
-      </div>
-    </div>
-    <form method="dialog" class="modal-backdrop">
-      <button>Zavřít</button>
-    </form>
-  </dialog>
-
-  <dialog id="payment-confirm-modal-cs" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">Potvrzení nákupu</h3>
-      <p class="py-4">Skvělá volba! Přesměrujeme vás na zabezpečenou platbu Stripe.
-        Po zaplacení se Vám ozveme a domluvíme prohlídku a předání přístupu.
-        Nezapoňte si ručník a cvičební boty. Těšíme se na vás v Olympia Gym!
-      </p>
-      <div class="modal-action">
-        <form method="dialog">
-          <button class="btn btn-ghost">Zavřít</button>
-        </form>
-        <a id="payment-continue-cs" href="#" class="btn btn-primary">Pokračovat k platbě</a>
-      </div>
-    </div>
-    <form method="dialog" class="modal-backdrop">
-      <button>Zavřít</button>
-    </form>
-  </dialog>
-
-  <dialog id="weekly-membership-modal-cs" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">Týdenní členství 333 Kč</h3>
-      <p class="py-2 text-sm text-gray-600">Týdenní členství za 333 Kč. Před platbou si můžete zkontrolovat, co přesně zahrnuje.</p>
-
-      <div class="mt-2 bg-white shadow-sm card ring-1 ring-gray-200">
-        <div class="p-4 card-body">
-          <div class="flex items-start justify-between gap-2">
-            <h4 class="text-base font-semibold text-gray-900">Týdenní členství</h4>
-            <span class="text-white border-0 badge bg-primary">333 Kč / týden</span>
-          </div>
-          <ul class="mt-1 space-y-1 text-sm text-gray-700 list-disc list-inside">
-            <li>Samoobslužný vstup</li>
-            <li>Žádné závazky</li>
-            <li>24/7 přístup</li>
-          </ul>
-        </div>
-      </div>
-
-      <p class="pt-3 text-sm text-gray-600">Po kliknutí na Pokračovat budete přesměrováni na zabezpečenou platbu Stripe.</p>
-
-      <div class="modal-action">
-        <form method="dialog">
-          <button class="btn btn-ghost">Zavřít</button>
-        </form>
-        <a id="weekly-membership-continue-cs" href="#" class="btn btn-primary">Pokračovat na Stripe</a>
-      </div>
-    </div>
-    <form method="dialog" class="modal-backdrop">
-      <button>Zavřít</button>
-    </form>
-  </dialog>
 </body>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    var weeklyMembershipModal = document.getElementById('weekly-membership-modal-cs');
-    var weeklyMembershipContinue = document.getElementById('weekly-membership-continue-cs');
-    var weeklyMembershipButtons = document.querySelectorAll('a[data-weekly-membership-modal="true"]');
-
-    if (!weeklyMembershipModal || !weeklyMembershipContinue || !weeklyMembershipButtons.length) {
-      return;
-    }
-
-    weeklyMembershipButtons.forEach(function (button) {
-      button.addEventListener('click', function (event) {
-        event.preventDefault();
-        var destination = button.getAttribute('href');
-        if (!destination) {
-          return;
-        }
-        weeklyMembershipContinue.setAttribute('href', destination);
-        weeklyMembershipModal.showModal();
-      });
-    });
-  });
-
-  document.addEventListener('DOMContentLoaded', function () {
-    var lockerModal = document.getElementById('locker-confirm-modal-cs');
-    var lockerContinue = document.getElementById('locker-continue-cs');
-    var lockerButtons = document.querySelectorAll('a[data-locker-confirm="true"]');
-
-    if (lockerModal && lockerContinue && lockerButtons.length) {
-      lockerButtons.forEach(function (button) {
-        button.addEventListener('click', function (event) {
-          event.preventDefault();
-          var destination = button.getAttribute('href');
-          if (!destination) { return; }
-          lockerContinue.setAttribute('href', destination);
-          lockerModal.showModal();
-        });
-      });
-    }
-  });
-
-  document.addEventListener('DOMContentLoaded', function () {
-    var paymentModal = document.getElementById('payment-confirm-modal-cs');
-    var continueButton = document.getElementById('payment-continue-cs');
-    var triggerButtons = document.querySelectorAll('a[data-payment-confirm="true"]');
-
-    if (!paymentModal || !continueButton || !triggerButtons.length) {
-      return;
-    }
-
-    triggerButtons.forEach(function (button) {
-      button.addEventListener('click', function (event) {
-        event.preventDefault();
-        var destination = button.getAttribute('href');
-        if (!destination) {
-          return;
-        }
-        continueButton.setAttribute('href', destination);
-        paymentModal.showModal();
-      });
-    });
-  });
-</script>
 
 <script>
   (function () {

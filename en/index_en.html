@@ -28,11 +28,6 @@
 
 <body class="pb-24 bg-gray-100 md:pb-0">
   <header class="fixed inset-x-0 top-0 z-50 border-b border-white/20 bg-black/60 backdrop-blur-md">
-    <div class="px-4 py-2 font-sans text-center text-white sm:px-6 lg:px-8" style="background-image: linear-gradient(to right, var(--color-primary), var(--color-primary-light));">
-      <span class="text-sm font-semibold sm:text-base">
-        🔥 SPECIAL OFFER: 6 months for 999 Kč/month + FREE Training Entry! <a href="#discount" class="underline underline-offset-2 hover:opacity-90">[Claim Offer →]</a>
-      </span>
-    </div>
     <nav class="px-4 mx-auto navbar max-w-7xl sm:px-6 lg:px-8" aria-label="Global">
       <div class="navbar-start">
         <a href="index_en.html" class="gap-2 px-2 text-white normal-case btn btn-ghost">
@@ -43,7 +38,6 @@
 
       <div class="hidden navbar-center md:flex">
         <ul class="gap-1 px-1 text-white menu menu-horizontal">
-          <li><a href="index_en.html#clenstvi">Membership</a></li>
           <li><a href="index_en.html#faq">FAQ</a></li>
           <li><a href="gallery_en.html">Gallery</a></li>
           <li><a href="rules_en.html">Rules</a></li>
@@ -72,7 +66,6 @@
             </svg>
           </label>
           <ul tabindex="0" class="p-2 mt-3 shadow menu menu-sm dropdown-content z-60 w-60 rounded-box bg-base-100 mobile-menu-panel">
-            <li><a href="index_en.html#clenstvi">Membership</a></li>
             <li><a href="index_en.html#faq">FAQ</a></li>
             <li><a href="gallery_en.html">Gallery</a></li>
             <li><a href="rules_en.html">Rules</a></li>
@@ -92,12 +85,9 @@
         <h1 class="text-4xl font-bold leading-tight sm:text-6xl lg:whitespace-nowrap">
           Private Fitness 24/7 in Ostrava
         </h1>
-        <p class="mt-6 text-lg leading-8 text-gray-100 sm:text-xl">
-          Absolute privacy and freedom. Work out anytime, no waiting.
+        <p class="inline-block max-w-2xl px-6 py-4 mt-10 text-lg font-bold leading-7 text-white bg-primary rounded-box shadow-xl ring-2 ring-white/80 sm:text-xl">
+          The facility is currently closed and memberships cannot be purchased.
         </p>
-        <div class="mt-10">
-          <a href="#clenstvi" class="btn btn-primary btn-lg">View pricing</a>
-        </div>
       </div>
     </div>
   </section>
@@ -182,225 +172,6 @@
     </div>
   </section>
 
-  <!-- Modal: Student Discount -->
-  <dialog id="modal_student_en" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">🎓 Student discount verification</h3>
-      <p class="py-2 text-sm text-gray-600">Fill this out, attach student verification and we will send you a 10% promo code.</p>
-      <form method="dialog" id="student_form_en">
-        <div class="mt-2 form-control">
-          <label class="label"><span class="label-text">Name</span></label>
-          <input type="text" name="name" required placeholder="Your name" class="w-full input input-bordered" />
-        </div>
-        <div class="mt-2 form-control">
-          <label class="label"><span class="label-text">Email</span></label>
-          <input type="email" name="email" required placeholder="you@email.com" class="w-full input input-bordered" />
-        </div>
-        <div class="modal-action">
-          <button type="button" onclick="document.getElementById('modal_student_en').close()" class="btn btn-ghost">Close</button>
-          <a href="mailto:olympiagymcz@gmail.com?subject=Student%20discount%20verification" class="btn btn-info">Send</a>
-        </div>
-      </form>
-    </div>
-    <form method="dialog" class="modal-backdrop"><button>close</button></form>
-  </dialog>
-
-  <!-- Modal: Referral -->
-  <dialog id="modal_referral_en" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">Referral reward</h3>
-      <p class="py-2 text-sm text-gray-600">Bring a friend and get a 10% discount for every month they stay active. Rewards stack.</p>
-      <div class="mt-2 form-control">
-        <label class="label"><span class="label-text">Your email (existing member)</span></label>
-        <input type="email" placeholder="you@email.com" class="w-full input input-bordered" />
-      </div>
-      <div class="mt-2 form-control">
-        <label class="label"><span class="label-text">New member email</span></label>
-        <input type="email" placeholder="friend@email.com" class="w-full input input-bordered" />
-      </div>
-      <div class="modal-action">
-        <form method="dialog">
-          <button class="btn btn-ghost">Close</button>
-        </form>
-        <a href="mailto:olympiagymcz@gmail.com?subject=Referral%20Program" class="btn btn-accent">Send</a>
-      </div>
-    </div>
-    <form method="dialog" class="modal-backdrop"><button>close</button></form>
-  </dialog>
-
-  <section class="w-full py-10 sm:py-8" id="clenstvi">
-    <div class="px-6 mx-auto max-w-7xl lg:px-8">
-      <div class="max-w-4xl mx-auto text-center">
-        <h2 class="text-base font-semibold leading-7 text-accent">
-          Membership Options
-        </h2>
-        <p class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-          Choose the one that suits you best.
-        </p>
-      </div>
-      <p class="max-w-2xl mx-auto mt-4 text-base leading-7 text-center text-gray-600 sm:mt-6 sm:text-lg sm:leading-8">
-        We are a private fitness center open 24/7. To ensure maximum comfort and safety, entry is granted only upon prior registration and payment. This prevents overcrowding and ensures ample space for all.
-      </p>
-
-      <div class="mt-6 sm:mt-8" id="discount">
-        <div class="flex flex-col gap-3 sm:flex-row sm:items-stretch sm:gap-6">
-
-          <!-- Student Discount Alert -->
-          <div role="alert" class="flex items-center flex-1 gap-3 px-4 py-2.5 text-gray-900 bg-white border border-gray-200 shadow-sm rounded-2xl min-h-20 sm:gap-4 sm:px-6 sm:py-3 sm:min-h-24">
-            <div class="p-0 stat">
-              <div class="text-xs text-gray-500 stat-title">🎓 Student discount</div>
-              <div class="text-xl stat-value text-accent sm:text-2xl">10%</div>
-              <div class="text-gray-500 stat-desc">After student verification</div>
-            </div>
-            <button onclick="document.getElementById('modal_student_en').showModal()" class="ml-auto btn btn-sm btn-outline btn-accent">Verify</button>
-          </div>
-
-          <!-- Referral Stat -->
-          <div class="flex items-center flex-1 gap-3 px-4 py-2.5 bg-white border border-gray-200 shadow-sm rounded-2xl min-h-20 sm:gap-4 sm:px-6 sm:py-3 sm:min-h-24">
-            <div class="p-0 stat">
-              <div class="text-xs text-gray-500 stat-title">Referral reward</div>
-              <div class="text-xl stat-value text-accent sm:text-2xl">10%</div>
-              <div class="text-gray-500 stat-desc">Train basically for free</div>
-            </div>
-            <button onclick="document.getElementById('modal_referral_en').showModal()" class="ml-auto btn btn-sm btn-outline btn-accent">Learn more</button>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="mt-8 space-y-4 sm:mt-10 sm:space-y-6" id="pricing">
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
-          <div class="order-2 bg-white shadow-xl card ring-1 ring-gray-200 md:order-1">
-            <div class="h-full p-5 text-gray-900 card-body sm:p-6 md:min-h-108">
-              <div class="md:min-h-28">
-                <h3 id="tier-weekly" class="text-xl font-semibold leading-tight text-gray-900">Weekly Membership</h3>
-                <p class="mt-2 text-sm text-gray-600">No long-term commitment.</p>
-              </div>
-              <p class="mt-3 text-4xl font-bold text-gray-900 sm:text-5xl">333 Kč</p>
-              <p class="-mt-2 text-sm font-medium text-gray-500">/week</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>Self-service entry</li>
-                <li>No commitments</li>
-                <li>24/7 access</li>
-              </ul>
-              <div class="mt-4 card-actions">
-                <a href="https://buy.stripe.com/bJe3cu4cJcfv8Qj3Gu43S06" data-payment-confirm="true" class="w-full bg-white btn btn-ghost border-primary text-primary hover:bg-white/90 hover:border-(--color-primary-light)">Choose Weekly</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="order-1 bg-white shadow-xl card md:order-2 md:shadow-2xl md:-translate-y-2" style="border: 2px solid var(--color-primary); box-shadow: 0 0 20px rgba(123, 66, 246, 0.3);" id="promo">
-            <div class="h-full p-5 text-gray-900 card-body sm:p-6 md:min-h-[29.7rem]">
-              <div class="md:min-h-28">
-                <span class="inline-flex px-3 py-1 text-xs font-semibold tracking-wide text-yellow-900 uppercase bg-yellow-300 rounded-md">BEST VALUE</span>
-                <h3 id="tier-six-month" class="mt-3 text-xl font-semibold text-gray-900">6-Month Special Package</h3>
-                <p class="mt-2 text-sm text-gray-600">The best membership deal with bonus included.</p>
-              </div>
-              <p class="mt-3 text-4xl font-bold text-gray-900 sm:text-5xl">999 Kč</p>
-              <p class="-mt-2 text-sm font-medium text-gray-500">/month for 6 months</p>
-              <p class="mt-1 text-xs text-gray-500">Save 1 800 Kč compared to monthly membership</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>⭐ FREE: Training Entry (1 000 Kč)</li>
-                <li>Self-service entry</li>
-                <li>24/7 access</li>
-              </ul>
-              <div class="mt-4 card-actions">
-                <a href="https://buy.stripe.com/bJeaEWeRna7nfeHdh443S07" data-payment-confirm="true" class="w-full text-white border-0 btn bg-primary hover:bg-(--color-primary-light)">I Want This Deal</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="order-3 bg-white shadow-xl card ring-1 ring-gray-200 md:order-3">
-            <div class="h-full p-5 text-gray-900 card-body sm:p-6 md:min-h-108">
-              <div class="md:min-h-28">
-                <h3 id="tier-monthly" class="text-xl font-semibold text-gray-900">Monthly Membership</h3>
-                <p class="mt-2 text-sm text-gray-600">Best for regular training.</p>
-              </div>
-              <p class="mt-3 text-4xl font-bold text-gray-900 sm:text-5xl">1299 Kč</p>
-              <p class="-mt-2 text-sm font-medium text-gray-500">/month</p>
-              <ul class="mt-3 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>Self-service entry</li>
-                <li>No commitments</li>
-                <li>24/7 access</li>
-              </ul>
-              <div class="mt-4 card-actions">
-                <a href="https://buy.stripe.com/eVa28N1Eadv31qwbII" data-payment-confirm="true" class="w-full bg-white btn btn-ghost border-primary text-primary hover:bg-white/90 hover:border-(--color-primary-light)">Choose Monthly</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 md:max-w-5xl md:mx-auto">
-          <div class="w-full shadow-lg bg-white/95 card ring-1 ring-gray-200 md:max-w-md md:justify-self-center">
-            <div class="p-4 text-gray-900 card-body sm:p-5">
-              <div class="md:min-h-20">
-                <h3 id="tier-trial" class="text-lg font-semibold text-gray-900">Trial Entry</h3>
-                <p class="mt-2 text-sm text-gray-600">One-time visit.</p>
-              </div>
-              <p class="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">200 Kč</p>
-              <p class="-mt-1 text-sm font-medium text-gray-500">/entry</p>
-              <ul class="mt-2 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>By appointment</li>
-                <li>Personal introduction</li>
-                <li>No commitment</li>
-              </ul>
-              <div class="mt-3 card-actions">
-                <a href="https://buy.stripe.com/3csdRvfv02QpfhmdQS" data-payment-confirm="true" class="w-full btn btn-outline border-primary text-primary hover:border-(--color-primary-light) hover:bg-(--color-primary-light) hover:text-white">Buy Entry</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="w-full shadow-lg bg-white/95 card ring-1 ring-gray-200 md:max-w-md md:justify-self-center">
-            <div class="p-4 text-gray-900 card-body sm:p-5">
-              <div class="md:min-h-20">
-                <h3 id="tier-personal-training" class="text-lg font-semibold text-gray-900">Personal Training with Entry</h3>
-                <p class="mt-2 text-sm text-gray-600">60-min session with trainer + entry</p>
-              </div>
-              <p class="mt-2 text-3xl font-bold text-gray-900 sm:text-4xl">1000 Kč</p>
-              <p class="-mt-1 text-sm font-medium text-gray-500">/session</p>
-              <ul class="mt-2 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-                <li>Trainer will contact you to schedule</li>
-                <li>Bring clean shoes and a towel</li>
-              </ul>
-              <div class="mt-3 card-actions">
-                <a href="https://buy.stripe.com/aEU7t71Ea9eNd9e6os" data-payment-confirm="true" class="w-full btn btn-outline border-primary text-primary hover:border-(--color-primary-light) hover:bg-(--color-primary-light) hover:text-white">Book Training</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Locker rental section (translated from Czech site) -->
-  <section class="w-full py-16 sm:py-8" id="additional-services">
-    <div class="px-6 mx-auto max-w-7xl lg:px-8">
-      <div class="max-w-4xl mx-auto text-center">
-        <h2 class="text-base font-semibold leading-7 text-accent">Additional services</h2>
-        <p class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">Locker rental</p>
-      </div>
-
-      <div class="max-w-3xl mx-auto mt-12">
-        <div class="bg-white shadow-xl card ring-1 ring-gray-200">
-          <div class="p-5 text-gray-900 card-body sm:p-6">
-            <h3 class="text-xl font-semibold text-gray-900">Personal locker</h3>
-            <p class="mt-2 text-sm text-gray-600">Don't want to bring your stuff every time you come to train? Rent a personal locker and keep your gear securely stored at our gym.</p>
-            <p class="mt-3 text-4xl font-bold text-gray-900 sm:text-5xl">200 Kč</p>
-            <p class="-mt-2 text-sm font-medium text-gray-500">/month</p>
-            <ul class="mt-3 space-y-1.5 text-sm text-gray-700 list-disc list-inside">
-              <li>Secure storage for workout clothes, towels and other equipment</li>
-              <li>Lockers are under camera surveillance</li>
-              <li>Limited number of lockers — reserve yours as soon as possible</li>
-            </ul>
-            <div class="mt-4 card-actions">
-              <a href="https://buy.stripe.com/8x27sKgZv4N35E77WK43S05" data-locker-confirm="true"
-                class="w-full btn btn-outline border-primary text-primary hover:border-(--color-primary-light) hover:bg-(--color-primary-light) hover:text-white">Rent a locker</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <section id="faq">
     <div class="px-6 py-16 mx-auto max-w-7xl sm:py-24 lg:px-8">
@@ -474,17 +245,6 @@
           </div>
         </div>
 
-        <div class="bg-white border border-gray-200 collapse collapse-plus">
-          <input type="radio" name="faq-accordion-en" />
-          <div class="text-base font-semibold text-gray-900 collapse-title">
-            Can I rent a locker?
-          </div>
-          <div class="text-gray-600 collapse-content">
-            <p>
-              Yes! A lockable locker costs 200 Kč per month. <a href="https://buy.stripe.com/8x27sKgZv4N35E77WK43S05" data-locker-confirm="true" class="font-semibold text-accent hover:text-accent-600">Rent a locker here</a>.
-            </p>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -526,100 +286,9 @@
       </svg>
       <span class="dock-label">Home</span>
     </a>
-    <a href="#clenstvi" aria-label="Pricing">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M6 4h12a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm2 7h8m-8 4h5" />
-      </svg>
-      <span class="dock-label">Pricing</span>
-    </a>
-    <a href="https://buy.stripe.com/bJe3cu4cJcfv8Qj3Gu43S06" data-payment-confirm="true" aria-label="Entry">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
-      </svg>
-      <span class="dock-label">Entry</span>
-    </a>
   </div>
-  <dialog id="locker-confirm-modal-en" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">Locker rental</h3>
-      <p class="py-4">Great choice! We will redirect you to a secure Stripe payment.
-        After payment, we will contact you and arrange which locker will be yours.
-      </p>
-      <div class="modal-action">
-        <form method="dialog">
-          <button class="btn btn-ghost">Close</button>
-        </form>
-        <a id="locker-continue-en" href="#" class="btn btn-primary">Continue to payment</a>
-      </div>
-    </div>
-    <form method="dialog" class="modal-backdrop">
-      <button>Close</button>
-    </form>
-  </dialog>
-
-  <dialog id="payment-confirm-modal-en" class="modal">
-    <div class="modal-box">
-      <h3 class="text-lg font-bold">Payment confirmation</h3>
-      <p class="py-4">Great choice!
-        We will redirect you to a secure Stripe payment.
-        After payment, we will contact you to find a time for your first entry.
-        Don't forget your towel and workout shoes. We look forward to seeing you at Olympia Gym!
-      </p>
-      <div class="modal-action">
-        <form method="dialog">
-          <button class="btn btn-ghost">Close</button>
-        </form>
-        <a id="payment-continue-en" href="#" class="btn btn-primary">Continue to payment</a>
-      </div>
-    </div>
-    <form method="dialog" class="modal-backdrop">
-      <button>Close</button>
-    </form>
-  </dialog>
 
 </body>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    var lockerModal = document.getElementById('locker-confirm-modal-en');
-    var lockerContinue = document.getElementById('locker-continue-en');
-    var lockerButtons = document.querySelectorAll('a[data-locker-confirm="true"]');
-
-    if (lockerModal && lockerContinue && lockerButtons.length) {
-      lockerButtons.forEach(function (button) {
-        button.addEventListener('click', function (event) {
-          event.preventDefault();
-          var destination = button.getAttribute('href');
-          if (!destination) { return; }
-          lockerContinue.setAttribute('href', destination);
-          lockerModal.showModal();
-        });
-      });
-    }
-  });
-
-  document.addEventListener('DOMContentLoaded', function () {
-    var paymentModal = document.getElementById('payment-confirm-modal-en');
-    var continueButton = document.getElementById('payment-continue-en');
-    var triggerButtons = document.querySelectorAll('a[data-payment-confirm="true"]');
-
-    if (!paymentModal || !continueButton || !triggerButtons.length) {
-      return;
-    }
-
-    triggerButtons.forEach(function (button) {
-      button.addEventListener('click', function (event) {
-        event.preventDefault();
-        var destination = button.getAttribute('href');
-        if (!destination) {
-          return;
-        }
-        continueButton.setAttribute('href', destination);
-        paymentModal.showModal();
-      });
-    });
-  });
-</script>
 
 <script>
   (function () {
@@ -681,42 +350,6 @@
 
 </script>
 
-<script>
-  (function () {
-    function getQueryParam(param) {
-      const queryString = window.location.search.substring(1);
-      const params = queryString.split('&');
-      for (var i = 0; i < params.length; i++) {
-        var pair = params[i].split('=');
-        if (pair[0] === param) {
-          return decodeURIComponent(pair[1]);
-        }
-      }
-      return null;
-    }
-
-    var clid = getQueryParam('clid');
-
-    if (clid) {
-      var membershipButtons = [
-        { selector: 'a[aria-describedby="tier-freelancer"]', conversionId: 'single_day_entry' },
-        { selector: 'a[aria-describedby="tier-weekly"]', conversionId: 'weekly_membership' },
-        { selector: 'a[aria-describedby="tier-enterprise"]', conversionId: 'monthly_membership' },
-        { selector: 'a[aria-describedby="tier-single-entry-trainer"]', conversionId: 'trainer_session' },
-      ];
-
-      membershipButtons.forEach(function (item) {
-        var btn = document.querySelector(item.selector);
-        if (btn) {
-          btn.addEventListener('click', function () {
-            var conversionURL = 'https://go.olympiagym.cz/.shortio/conversion?c=' + item.conversionId + '&clid=' + clid;
-            navigator.sendBeacon(conversionURL);
-          });
-        }
-      });
-    }
-  })();
-</script>
 <script defer id="reservanto-widget-script" type="text/javascript"
   src="https://booking.reservanto.cz/Script/reservanto-script.js?id=23970"></script>
 
